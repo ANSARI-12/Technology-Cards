@@ -1,0 +1,64 @@
+.card-1 {
+  border-top: 5px solid #ff4f64;
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+.card-2 {
+  border-top: 5px solid #00a8e7;
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+.card-3 {
+  border-top: 5px solid #44c4a1;
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+.card-4 {
+  border-top: 5px solid #fcc200;
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+/* Write CSS code here. */
+.heading {
+  color: #171f46;
+  font-size: 30px;
+}
+.paragraph {
+  color: #64748b;
+  font-size: 15px;
+}
+.img {
+  width: 30%;
+}
+.img-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+@media screen and (min-width: 992px) {
+  .card-1,
+  .card-2,
+  .card-3,
+  .card-4 {
+    width: 300px;
+  }
+  .img-container {
+    flex-direction: row;
+  }
+}
